@@ -13,6 +13,7 @@ body {
 }
 
 .caption .sub {
+  margin: 0;
   font-size: 13px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -20,12 +21,17 @@ body {
 }
 
 .caption .title {
+  margin: 4px 0 0 0;
   font-family: 'Playfair Display', serif;
   font-size: 36px;
-  margin-top: -6px;
 }
 
-/* --- PIN --- */
+.pin-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
 .pin {
   position: absolute;
   left: var(--x);
@@ -43,15 +49,14 @@ body {
   border-radius: 50% 50% 50% 0;
   transform: rotate(-45deg);
   margin: 0 auto;
-  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
   transition: transform 0.2s;
 }
 
 .pin:hover::before {
-  transform: rotate(-45deg) scale(1.2);
+  transform: rotate(-45deg) scale(1.15);
 }
 
-/* --- POPUP --- */
 .popup {
   position: absolute;
   bottom: calc(100% + 16px);
@@ -73,6 +78,7 @@ body {
 }
 
 .swatch {
+  display: block;
   height: 120px;
   background: var(--c);
 }
@@ -83,15 +89,16 @@ body {
 }
 
 .info .name {
+  margin: 0 0 4px 0;
   font-family: 'Playfair Display', serif;
   font-size: 17px;
   color: white;
-  margin-bottom: 4px;
 }
 
 .info .hex {
+  margin: 0;
   font-size: 11px;
   font-weight: 300;
-  color: rgba(255,255,255,0.5);
+  color: rgba(255, 255, 255, 0.5);
   letter-spacing: 0.1em;
 }
